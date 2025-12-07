@@ -163,6 +163,7 @@ export function Geant4Datasets(props: Geant4DatasetsProps) {
 				}}>
 				{geant4DownloadManagerState === DownloadManagerStatus.IDLE && (
 					<Button
+						id='start-geant4-dataset-download-button'
 						onClick={geant4DatasetDownloadStart}
 						variant='contained'>
 						Start download
